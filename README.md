@@ -2,17 +2,16 @@
 
 ## Features
 
-- User Signup
-- User Login
+- Signup API
+- Login API
 - JWT Authentication
-- Role-based Authorization
+- Role-based Access
 - SQLite Database
-- Protected Routes
 
-## Technologies Used
+## Technologies
 
 - Golang
-- Gin Framework
+- Gin
 - GORM
 - SQLite
 - JWT
@@ -24,18 +23,7 @@ go run main.go
 
 ## APIs
 
-### Signup
 POST /signup
-
-### Login
 POST /login
-
-### Profile
 GET /profile
-
-### Users
 GET /users
-
-## Authentication
-
-Pass JWT token in Authorization header.
